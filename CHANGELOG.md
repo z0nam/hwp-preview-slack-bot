@@ -3,6 +3,13 @@
 This project follows **CalVer**: `YYYY.0M.0D.N` where `N` increments
 for multiple releases on the same date.
 
+## Unreleased
+
+- `samples/` now holds documents made for this project (`sample-xml.hwpx` with
+  hwp-agent, `sample-binary.hwp` with hwplib) instead of third-party
+  documents; NOTICE and the READMEs say so. The internal `context.md` notes
+  were removed from the repository.
+
 ## 2026.11.24.1 — 2026-11-24
 
 - **Skip** converting an `.hwp`/`.hwpx` when the same message already carries

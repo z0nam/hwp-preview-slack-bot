@@ -85,7 +85,6 @@ scripts/make_icon.py                   Slack 앱 아이콘 생성기 (Pillow)
 assets/icon.png                        Slack 앱 등록용 아이콘 (1024×1024)
 samples/                               변환 검증용 (PDF는 .gitignore)
 vendor/rhwp/                           받아온 rhwp 바이너리 (gitignore)
-context.md                             내부 컨텍스트 (AI/신규합류자용)
 docs/rhwp-migration.md                 LibreOffice → rhwp 전환 배경
 ```
 

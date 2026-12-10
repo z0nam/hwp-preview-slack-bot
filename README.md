@@ -127,7 +127,6 @@ assets/icon.png                        Slack app icon, 1024×1024
 samples/                               Conversion-fidelity test inputs
 vendor/rhwp/                           Fetched rhwp binary (gitignored)
 examples/launchd.template.plist        macOS keep-alive template
-context.md                             Project / decision notes (Korean)
 docs/rhwp-migration.md                 Why the engine moved from LibreOffice to rhwp
 ```
 
